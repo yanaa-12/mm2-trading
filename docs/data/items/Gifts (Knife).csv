@@ -1107,3 +1107,5 @@ timestamp,value,demand,rarity,last_change,stability
 2026-12-30T18:00:00Z,0.6,2,2,0,Stable
 2026-12-30T21:00:00Z,0.6,2,2,0,Stable
 2026-12-30T21:00:00Z,95,2,4,0,Stable
+2026-12-31T06:00:00Z,95,2,4,0,Stable
+2026-12-31T06:00:00Z,0.6,2,2,0,Stable

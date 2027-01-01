@@ -1,3 +1,4 @@
 timestamp,value,demand,rarity,last_change,stability
 2027-01-01T06:00:00Z,1135,5,4,0,Fluctuating
 2027-01-01T09:00:00Z,1135,5,4,0,Fluctuating
+2027-01-01T12:00:00Z,1135,5,4,0,Fluctuating

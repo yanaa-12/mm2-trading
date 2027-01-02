@@ -3130,3 +3130,6 @@ timestamp,value,demand,rarity,last_change,stability
 2027-01-02T06:00:00Z,3,1,2,0,Underpaid For
 2027-01-02T06:00:00Z,0.01,1,1,0,Stable
 2027-01-02T06:00:00Z,0.002,1,1,0,Stable
+2027-01-02T09:00:00Z,3,1,2,0,Underpaid For
+2027-01-02T09:00:00Z,0.01,1,1,0,Stable
+2027-01-02T09:00:00Z,0.002,1,1,0,Stable
